@@ -1,1 +1,1 @@
-Что это?
+https://github.com/fpmi-tp2022/labrabota5t1-scorpion/wiki
